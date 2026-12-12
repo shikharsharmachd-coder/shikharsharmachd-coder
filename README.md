@@ -48,17 +48,4 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shikharsharmachd-coder&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shikharsharmachd-coder&layout=compact&theme=default&hide_border=true" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=shikharsharmachd-coder&theme=default&hide_border=true" alt="GitHub streak"/>
-</p>
-
----
-
 <p align="center"><i>⭐ Thanks for visiting! Feel free to explore my repos and connect with me.</i></p>
