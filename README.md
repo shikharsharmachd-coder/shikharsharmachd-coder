@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Shikharr Sharma</h1>
+<h1 align="center">Hi 👋, I'm Shikhar Sharma</h1>
 <h3 align="center">B.E. CSE (AI & ML) Student · Aspiring Software Engineer · Cybersecurity Enthusiast</h3>
 
 <p align="center">
